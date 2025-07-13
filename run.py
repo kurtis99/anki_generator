@@ -20,6 +20,13 @@ from pathlib import Path
 import pytesseract
 from PIL import Image, ImageOps
 
+
+def write_txt(img_path: Path, in_txt: str) -> None:
+    img_path = img_path.with_suffix(".log")
+    with open(img_path, "w") as fd:
+        fd.write(in_txt)
+
+
 # ---------- OCR helper ------------------------------------------------------ #
 def ocr_image(img_path: Path, lang: str) -> str:
     """
@@ -30,7 +37,9 @@ def ocr_image(img_path: Path, lang: str) -> str:
     gray = ImageOps.grayscale(img)
     inverted = ImageOps.invert(gray)
     custom_cfg = f"--oem 3 --psm 6 -l {lang}"
-    return pytesseract.image_to_string(inverted, config=custom_cfg)
+    out_txt = pytesseract.image_to_string(inverted, config=custom_cfg)
+    write_txt(img_path, out_txt)
+    return out_txt
 
 
 # ---------- Word handling helpers ------------------------------------------ #
@@ -66,13 +75,19 @@ def main() -> None:
     if not args.imagedir.is_dir():
         sys.exit(f"Error: {args.imagedir} is not a directory")
 
+    nlp = spacy.load("de_core_news_sm")
+
     extracted_words: set[str] = set()
     for img_path in sorted(args.imagedir.iterdir()):
         if img_path.suffix.lower() not in {".png", ".jpg", ".jpeg", ".bmp", ".tiff", ".webp"}:
             continue  # skip non-image files
         try:
             text = ocr_image(img_path, args.lang)
-            extracted_words |= extract_words(text)
+            raw_words = extract_words(text)
+
+            doc = nlp(" ".join(raw_words))
+            lemmatized = {token.lemma_.lower() for token in doc if token.lemma_.isalpha()}
+            extracted_words |= lemmatized
         except Exception as exc:
             print(f"[WARN] Skipping {img_path.name}: {exc}", file=sys.stderr)
 
