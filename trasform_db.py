@@ -19,7 +19,7 @@ import spacy
 
 def lemmatize_words(words: set[str], nlp) -> set[str]:
     doc = nlp(" ".join(words))
-    return {token.lemma_.lower() for token in doc if token.lemma_.isalpha()}
+    return {token.lemma_.lower() for token in doc if token.lemma_.isalpha() and token.has_vector}
 
 
 def main():

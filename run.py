@@ -20,12 +20,29 @@ from pathlib import Path
 import pytesseract
 from PIL import Image, ImageOps
 
+import spacy
+
+import hunspell
+
+HUNSPELL = hunspell.HunSpell('/usr/share/hunspell/de_DE.dic', '/usr/share/hunspell/de_DE.aff')
+
 
 def write_txt(img_path: Path, in_txt: str) -> None:
     img_path = img_path.with_suffix(".log")
     with open(img_path, "w") as fd:
         fd.write(in_txt)
 
+def normalize_text(text: str) -> str:
+    # Fix "anzu-   sehen" → "anzusehen"
+    text = re.sub(r'-\s+', '', text)
+
+    # Replace all remaining newlines with space
+    text = re.sub(r'\n+', ' ', text)
+
+    # Optionally: Normalize multiple spaces to one
+    text = re.sub(r'\s+', ' ', text).strip()
+
+    return text
 
 # ---------- OCR helper ------------------------------------------------------ #
 def ocr_image(img_path: Path, lang: str) -> str:
@@ -39,16 +56,27 @@ def ocr_image(img_path: Path, lang: str) -> str:
     custom_cfg = f"--oem 3 --psm 6 -l {lang}"
     out_txt = pytesseract.image_to_string(inverted, config=custom_cfg)
     write_txt(img_path, out_txt)
-    return out_txt
+    return normalize_text(out_txt)
 
 
 # ---------- Word handling helpers ------------------------------------------ #
 WORD_RE = re.compile(r"[A-Za-zÀ-ÖØ-öø-ÿäöüÄÖÜß']+")
 
-def extract_words(text: str) -> set[str]:
-    """Return a lowercase set of words found in *text*."""
-    return {w.lower() for w in WORD_RE.findall(text)}
+def extract_valid_lemmas(nlp: spacy.Language, text: str) -> set[str]:
+    doc = nlp(text)
+    valid_words = set()
 
+    for token in doc:
+        lemma = token.lemma_.lower()
+
+        if (
+            lemma.isalpha()             # only alphabetic words
+            and not token.is_stop       # exclude stopwords (e.g., "und", "ist")
+            and HUNSPELL.spell(lemma)   # must exist in dictionary
+        ):
+            valid_words.add(lemma)
+
+    return valid_words
 
 def load_known_words(path: Path) -> set[str]:
     """Load known words (one per line).  Return empty set if the file is absent."""
@@ -75,32 +103,35 @@ def main() -> None:
     if not args.imagedir.is_dir():
         sys.exit(f"Error: {args.imagedir} is not a directory")
 
-    nlp = spacy.load("de_core_news_sm")
+    nlp = spacy.load("de_core_news_lg")
+    print(type(nlp))
 
     extracted_words: set[str] = set()
     for img_path in sorted(args.imagedir.iterdir()):
         if img_path.suffix.lower() not in {".png", ".jpg", ".jpeg", ".bmp", ".tiff", ".webp"}:
             continue  # skip non-image files
         try:
-            text = ocr_image(img_path, args.lang)
-            raw_words = extract_words(text)
+            print(f"Processing {img_path}")
 
-            doc = nlp(" ".join(raw_words))
-            lemmatized = {token.lemma_.lower() for token in doc if token.lemma_.isalpha()}
+            text = ocr_image(img_path, args.lang)
+            lemmatized = extract_valid_lemmas(nlp, text)
             extracted_words |= lemmatized
+
+            known_words = load_known_words(args.known)
+            new_words = extracted_words - known_words
+
+            if new_words:
+                print("New words:")
+                for w in sorted(new_words):
+                    print(" ", w)
+                save_known_words(args.known, known_words | new_words)
+            else:
+                print("No new words found 👌")
+
         except Exception as exc:
             print(f"[WARN] Skipping {img_path.name}: {exc}", file=sys.stderr)
 
-    known_words = load_known_words(args.known)
-    new_words = extracted_words - known_words
 
-    if new_words:
-        print("New words:")
-        for w in sorted(new_words):
-            print(" ", w)
-        save_known_words(args.known, known_words | new_words)
-    else:
-        print("No new words found 👌")
 
 if __name__ == "__main__":
     main()
