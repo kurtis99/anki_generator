@@ -73,6 +73,7 @@ def extract_valid_lemmas(nlp: spacy.Language, text: str) -> set[str]:
             lemma.isalpha()             # only alphabetic words
             and not token.is_stop       # exclude stopwords (e.g., "und", "ist")
             and HUNSPELL.spell(lemma)   # must exist in dictionary
+            and len(lemma) > 1
         ):
             valid_words.add(lemma)
 
@@ -104,7 +105,6 @@ def main() -> None:
         sys.exit(f"Error: {args.imagedir} is not a directory")
 
     nlp = spacy.load("de_core_news_lg")
-    print(type(nlp))
 
     extracted_words: set[str] = set()
     for img_path in sorted(args.imagedir.iterdir()):
