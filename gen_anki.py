@@ -1,32 +1,27 @@
 import os
 import csv
 import sys
-from openai import OpenAI
+import spacy
 from typing import List
+from openai import OpenAI
 
-# CONFIG
-INPUT_FILE = "test_words.txt"
+INPUT_FILE = "known_words.txt"
 OUTPUT_FILE = "anki_cards.csv"
-BATCH_SIZE = 5  # Number of words per request
+BATCH_SIZE = 10
 
-# Load API key and initialize client
 api_key = os.getenv("API_KEY")
 if not api_key:
     print("❌ Error: API_KEY environment variable not set.")
     sys.exit(1)
+
 client = OpenAI(api_key=api_key)
 
-# Supported models
 SUPPORTED_MODELS = [
     "gpt-4.1",
-    "gpt-4.1-mini",
-    "gpt-4.1-nano",
     "gpt-4o",
-    "gpt-4o-mini",
     "gpt-3.5-turbo"
 ]
 
-# Ask user to select model
 def select_model():
     print("Available models:")
     for i, model in enumerate(SUPPORTED_MODELS):
@@ -38,20 +33,18 @@ def select_model():
         print("❌ Invalid selection.")
         sys.exit(1)
 
-# Create prompt from a batch of words
 def build_prompt(words: List[str]) -> str:
     prompt = (
         "For each of the following German words:\n"
-        "1. Give 1–3 possible English translations (if multiple meanings exist, choose common ones)\n"
-        "2. Provide one example sentence in German using the word\n"
-        "3. Translate that sentence into English\n\n"
-        "Output format (one per line):\n"
+        "1. Give 1–3 possible English translations\n"
+        "2. Provide one German example sentence using the word\n"
+        "3. Provide its English translation\n\n"
+        "Format (one per line):\n"
         "Word;Translation(s);German sentence;English sentence\n\n"
     )
     prompt += "\n".join(words)
     return prompt
 
-# Parse the GPT response
 def parse_response(text: str) -> List[List[str]]:
     lines = [line.strip() for line in text.strip().split("\n") if line.strip()]
     rows = []
@@ -63,18 +56,47 @@ def parse_response(text: str) -> List[List[str]]:
             print(f"⚠️ Skipping malformed line: {line}")
     return rows
 
+def load_existing_words() -> set:
+    if not os.path.exists(OUTPUT_FILE):
+        return set()
+    with open(OUTPUT_FILE, encoding="utf-8") as f:
+        reader = csv.reader(f, delimiter=";")
+        next(reader, None)  # skip header
+        return {row[0] for row in reader if row}
+
+def load_input_words() -> List[str]:
+    with open(INPUT_FILE, encoding="utf-8") as f:
+        return [line.strip() for line in f if line.strip()]
+
+def add_article_if_noun(word: str, nlp: spacy.Language) -> str:
+    doc = nlp(word)
+    for token in doc:
+        if token.pos_ == "NOUN":
+            gender = token.morph.get("Gender")
+            if "Masc" in gender:
+                return f"der {word}"
+            elif "Fem" in gender:
+                return f"die {word}"
+            elif "Neut" in gender:
+                return f"das {word}"
+    return word  # return unchanged if not a noun
+
 def main():
     model = select_model()
+    input_words = load_input_words()
+    existing_words = load_existing_words()
 
-    # Load input words
-    with open(INPUT_FILE, encoding="utf-8") as f:
-        words = [line.strip() for line in f if line.strip()]
+    new_words = [w for w in input_words if w not in existing_words]
+    if not new_words:
+        print("✅ No new words to process.")
+        return
 
-    all_rows = []
-    for i in range(0, len(words), BATCH_SIZE):
-        batch = words[i:i+BATCH_SIZE]
+    print(f"🆕 Found {len(new_words)} new word(s) to process.")
+    all_new_rows = []
+
+    for i in range(0, len(new_words), BATCH_SIZE):
+        batch = new_words[i:i+BATCH_SIZE]
         print(f"🔄 Processing batch: {batch}")
-
         prompt = build_prompt(batch)
 
         try:
@@ -84,20 +106,26 @@ def main():
                 temperature=0.3,
             )
             content = response.choices[0].message.content
-            batch_rows = parse_response(content)
-            all_rows.extend(batch_rows)
+            new_rows = parse_response(content)
+            all_new_rows.extend(new_rows)
         except Exception as e:
-            print(f"❌ Error in batch {batch}: {e}")
+            print(f"❌ Error with batch {batch}: {e}")
             for word in batch:
-                all_rows.append([word, "ERROR", "ERROR", "ERROR"])
+                all_new_rows.append([word, "ERROR", "ERROR", "ERROR"])
 
-    # Write to CSV
-    with open(OUTPUT_FILE, "w", newline="", encoding="utf-8") as csvfile:
+    nlp = spacy.load("de_core_news_lg")
+
+    # Append new rows to the output CSV
+    file_exists = os.path.exists(OUTPUT_FILE)
+    with open(OUTPUT_FILE, "a", newline="", encoding="utf-8") as csvfile:
         writer = csv.writer(csvfile, delimiter=";")
-        writer.writerow(["German Word", "English", "German Example", "English Example"])
-        writer.writerows(all_rows)
+        if not file_exists:
+            writer.writerow(["German Word", "English", "German Example", "English Example"])
+        for row in all_new_rows:
+            word_with_article = add_article_if_noun(row[0], nlp)
+            writer.writerow([word_with_article] + row[1:])
 
-    print(f"\n✅ Done! Output saved to {OUTPUT_FILE}")
+    print(f"\n✅ Added {len(all_new_rows)} new word(s) to {OUTPUT_FILE}")
 
 if __name__ == "__main__":
     main()

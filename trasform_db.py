@@ -15,11 +15,7 @@ import argparse
 from pathlib import Path
 
 import spacy
-
-
-def lemmatize_words(words: set[str], nlp) -> set[str]:
-    doc = nlp(" ".join(words))
-    return {token.lemma_.lower() for token in doc if token.lemma_.isalpha() and token.has_vector}
+from lemmatize import normalize_and_lemmatize_tokens
 
 
 def main():
@@ -33,15 +29,30 @@ def main():
         return
 
     original_words = {
-        line.strip().lower()
+        line.strip()
         for line in args.input.read_text(encoding="utf-8").splitlines()
         if line.strip()
     }
 
     print(f"Loaded {len(original_words)} words from {args.input}")
 
-    nlp = spacy.load("de_core_news_sm")
-    lemmatized_words = lemmatize_words(original_words, nlp)
+    nlp = spacy.load("de_core_news_lg")
+    lemmatized_words = set()
+    for word in original_words:
+        normalized_word = normalize_and_lemmatize_tokens(word, nlp)
+        if len(normalized_word) == 0:
+            print(f"Zero normalization {word}")
+            continue
+
+        if (len(normalized_word) > 1):
+            print(normalized_word)
+        print(word, normalized_word)
+        normalized_word = normalized_word.pop()
+        lemmatized_words.add(normalized_word)
+
+    changed = original_words - lemmatized_words
+
+    print(f"Changed words {len(changed)}: {sorted(changed)}")
 
     args.input.write_text("\n".join(sorted(lemmatized_words)), encoding="utf-8")
     print(f"Saved {len(lemmatized_words)} lemmatized words back to {args.input}")

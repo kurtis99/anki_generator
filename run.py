@@ -17,12 +17,14 @@ import re
 import sys
 from pathlib import Path
 
+import fitz
+import spacy
+import hunspell
+
 import pytesseract
 from PIL import Image, ImageOps
 
-import spacy
-
-import hunspell
+from lemmatize import normalize_and_lemmatize_tokens
 
 HUNSPELL = hunspell.HunSpell('/usr/share/hunspell/de_DE.dic', '/usr/share/hunspell/de_DE.aff')
 
@@ -58,9 +60,13 @@ def ocr_image(img_path: Path, lang: str) -> str:
     write_txt(img_path, out_txt)
     return normalize_text(out_txt)
 
+def pdf_to_text(file_path: str) -> str:
+    doc = fitz.open(file_path)
+    for page in doc:
+        print(page.get_text())
+#    print(normalize_text("\n".join(page.get_text() for page in doc)))
+    return normalize_text("\n".join(page.get_text() for page in doc))
 
-# ---------- Word handling helpers ------------------------------------------ #
-WORD_RE = re.compile(r"[A-Za-zÀ-ÖØ-öø-ÿäöüÄÖÜß']+")
 
 def extract_valid_lemmas(nlp: spacy.Language, text: str) -> set[str]:
     doc = nlp(text)
@@ -72,10 +78,14 @@ def extract_valid_lemmas(nlp: spacy.Language, text: str) -> set[str]:
         if (
             lemma.isalpha()             # only alphabetic words
             and not token.is_stop       # exclude stopwords (e.g., "und", "ist")
-            and HUNSPELL.spell(lemma)   # must exist in dictionary
+            and (HUNSPELL.spell(lemma) or HUNSPELL.spell(lemma.capitalize()) or HUNSPELL.spell(lemma.lower()))
             and len(lemma) > 1
         ):
             valid_words.add(lemma)
+        #is_stop = token.is_stop
+        #is_alpha = lemma.isalpha()
+        #is_hunspell = HUNSPELL.spell(lemma)
+        #print("Valid word: {} is_stop:{} is_alpha:{} is_hunspell:{}".format(lemma, is_stop, is_alpha, is_hunspell))
 
     return valid_words
 
@@ -83,7 +93,7 @@ def load_known_words(path: Path) -> set[str]:
     """Load known words (one per line).  Return empty set if the file is absent."""
     if not path.exists():
         return set()
-    return {line.strip().lower() for line in path.read_text(encoding="utf-8").splitlines() if line.strip()}
+    return {line.strip() for line in path.read_text(encoding="utf-8").splitlines() if line.strip()}
 
 
 def save_known_words(path: Path, words: set[str]) -> None:
@@ -108,13 +118,17 @@ def main() -> None:
 
     extracted_words: set[str] = set()
     for img_path in sorted(args.imagedir.iterdir()):
-        if img_path.suffix.lower() not in {".png", ".jpg", ".jpeg", ".bmp", ".tiff", ".webp"}:
+        file_suffix = img_path.suffix.lower()
+        if file_suffix not in {".png", ".jpg", ".jpeg", ".bmp", ".tiff", ".webp", ".pdf"}:
             continue  # skip non-image files
         try:
             print(f"Processing {img_path}")
 
-            text = ocr_image(img_path, args.lang)
-            lemmatized = extract_valid_lemmas(nlp, text)
+            if file_suffix == ".pdf":
+                text = pdf_to_text(img_path)
+            else:
+                text = ocr_image(img_path, args.lang)
+            lemmatized = normalize_and_lemmatize_tokens(text, nlp)
             extracted_words |= lemmatized
 
             known_words = load_known_words(args.known)
