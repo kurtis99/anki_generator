@@ -7,6 +7,8 @@ from openai import OpenAI
 
 INPUT_FILE = "known_words.txt"
 OUTPUT_FILE = "anki_cards.csv"
+#INPUT_FILE = "test.txt"
+#OUTPUT_FILE = "anki_test.csv"
 BATCH_SIZE = 10
 
 api_key = os.getenv("API_KEY")

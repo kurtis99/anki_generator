@@ -46,7 +46,7 @@ def main():
 
         if (len(normalized_word) > 1):
             print(normalized_word)
-        print(word, normalized_word)
+#        print(word, normalized_word)
         normalized_word = normalized_word.pop()
         lemmatized_words.add(normalized_word)
 

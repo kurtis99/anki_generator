@@ -20,8 +20,9 @@ from lemmatize import normalize_and_lemmatize_tokens
 def main():
     text = sys.argv[-1]
     nlp = spacy.load("de_core_news_lg")
+    #nlp = spacy.load("de_core_news_md")
 
-    valid_words = normalize_and_lemmatize_tokens(text, nlp)
+    valid_words = normalize_and_lemmatize_tokens(text, nlp, True)
     print(valid_words)
 
 

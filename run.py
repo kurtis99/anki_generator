@@ -67,6 +67,9 @@ def pdf_to_text(file_path: str) -> str:
 #    print(normalize_text("\n".join(page.get_text() for page in doc)))
     return normalize_text("\n".join(page.get_text() for page in doc))
 
+def txt_to_text(file_path: str) -> str:
+    with open(file_path, "r") as fd:
+        return normalize_text(fd.read())
 
 def extract_valid_lemmas(nlp: spacy.Language, text: str) -> set[str]:
     doc = nlp(text)
@@ -119,12 +122,14 @@ def main() -> None:
     extracted_words: set[str] = set()
     for img_path in sorted(args.imagedir.iterdir()):
         file_suffix = img_path.suffix.lower()
-        if file_suffix not in {".png", ".jpg", ".jpeg", ".bmp", ".tiff", ".webp", ".pdf"}:
+        if file_suffix not in {".png", ".jpg", ".jpeg", ".bmp", ".tiff", ".webp", ".pdf", ".txt"}:
             continue  # skip non-image files
         try:
             print(f"Processing {img_path}")
 
-            if file_suffix == ".pdf":
+            if file_suffix == ".txt":
+                text = txt_to_text(img_path)
+            elif file_suffix == ".pdf":
                 text = pdf_to_text(img_path)
             else:
                 text = ocr_image(img_path, args.lang)

@@ -70,7 +70,6 @@ die Fahrt;drive, trip, journey;Die Fahrt nach Berlin dauert etwa fünf Stunden.;
 die Familie;family;Meine Familie kommt am Wochenende zu Besuch.;My family is coming to visit this weekend.
 die Farbe;color, paint;Welche Farbe hat dein neues Auto?;What color is your new car?
 die Feder;feather, pen;Der Vogel verlor eine Feder.;The bird lost a feather.
-Felix;Felix;Felix ist mein bester Freund.;Felix is my best friend.
 das Fenster;window;Kannst du bitte das Fenster öffnen?;Can you please open the window?
 das Fett;fat, grease;Zu viel Fett in der Ernährung ist ungesund.;Too much fat in the diet is unhealthy.
 das Fieber;fever;Er hat hohes Fieber und muss im Bett bleiben.;He has a high fever and must stay in bed.
@@ -159,9 +158,6 @@ die Länge;length;Die Länge des Tisches beträgt zwei Meter.;The length of the 
 die Lösung;solution, answer;Hast du die Lösung für das Problem gefunden?;Did you find the solution to the problem?
 das Mahl;meal;Das Abendmahl war sehr lecker.;The evening meal was very delicious.
 die Mama;mom, mother;Mama hat heute Geburtstag.;Mom's birthday is today.
-Marie;Marie;Marie ist meine beste Freundin.;Marie is my best friend.
-Martin;Martin;Martin spielt gerne Fußball.;Martin likes to play soccer.
-Max;Max;Max ist mein bester Freund.;Max is my best friend.
 die Meinung;opinion, view;Ich habe eine andere Meinung zu diesem Thema.;I have a different opinion on this topic.
 der Mensch;person, human, man;Jeder Mensch hat das Recht auf Freiheit.;Every person has the right to freedom.
 das Messer;knife;Das Messer ist sehr scharf.;The knife is very sharp.
@@ -177,7 +173,6 @@ Moser;To grumble, To complain;Er mosert ständig über das Essen in der Kantine.
 die Musik;Music;Ich höre gerne klassische Musik, wenn ich arbeite.;I like to listen to classical music when I work.
 die Mutter;Mother;Meine Mutter backt den besten Apfelkuchen.;My mother bakes the best apple pie.
 die Möglichkeit;Possibility, Opportunity;Es gibt die Möglichkeit, im Ausland zu studieren.;There is the possibility to study abroad.
-München;Munich;München ist bekannt für das Oktoberfest.;Munich is famous for the Oktoberfest.
 das Nachbarhaus;Neighboring house;Das Nachbarhaus wird gerade renoviert.;The neighboring house is currently being renovated.
 der Nachteil;Disadvantage, Drawback;Ein Nachteil des Autos ist der hohe Benzinverbrauch.;A disadvantage of the car is the high fuel consumption.
 die Nahrung;Food, Nutrition;Gesunde Nahrung ist wichtig für ein langes Leben.;Healthy food is important for a long life.
@@ -767,3 +762,508 @@ der äquivalent;equivalent;Das ist das äquivalent zu einem Liter Wasser.;That i
 überholen;overtake, pass, surpass;Das Auto hat uns auf der Autobahn überholt.;The car overtook us on the highway.
 übernehmen;take over, assume, adopt;Er wird die Firma seines Vaters übernehmen.;He will take over his father's company.
 überwiegen;outweigh, prevail, predominate;Die Vorteile überwiegen die Nachteile.;The advantages outweigh the disadvantages.
+der Abend;evening;Wir treffen uns heute Abend im Kino.;We are meeting at the cinema this evening.
+der Abendtisch;dinner table, evening table;Am Abendtisch besprechen wir unseren Tag.;At the dinner table, we talk about our day.
+die Abfahrt;departure, exit (road), downhill (skiing);Die Abfahrt des Zuges ist um 8 Uhr.;The departure of the train is at 8 o'clock.
+der Affen;monkeys, apes;Im Zoo gibt es viele Affen zu sehen.;There are many monkeys to see at the zoo.
+das Aktuelles;news, current events, latest;Hast du das Aktuelles im Fernsehen gesehen?;Did you see the news on TV?
+der Alkohol;alcohol;Alkohol ist für Jugendliche verboten.;Alcohol is forbidden for minors.
+der Alligator;alligator;Der Alligator schwimmt im Fluss.;The alligator is swimming in the river.
+das Alter;age;Wie alt bist du? – Mein Alter ist 20 Jahre.;How old are you? – My age is 20 years.
+der Anfang;beginning, start;Am Anfang war alles sehr schwierig.;At the beginning, everything was very difficult.
+die Angina;angina, sore throat, tonsillitis;Ich habe Angina und muss zum Arzt gehen.;I have angina and need to go to the doctor.
+die Angst;fear, anxiety;Sie hat große Angst vor Spinnen.;She is very afraid of spiders.
+die Ansicht;opinion, view, perspective;Meiner Ansicht nach ist das eine gute Idee.;In my opinion, that's a good idea.
+der Anspruch;claim, demand, entitlement;Er hat keinen Anspruch auf das Geld.;He has no claim to the money.
+der Anteil;share, portion, part;Sie hat einen großen Anteil am Erfolg.;She has a large share in the success.
+die Anzahl;number, quantity;Die Anzahl der Teilnehmer ist begrenzt.;The number of participants is limited.
+das Aquarium;aquarium, fish tank;Im Wohnzimmer steht ein großes Aquarium.;There is a large aquarium in the living room.
+der Artikel;article, item;Ich habe einen interessanten Artikel gelesen.;I read an interesting article.
+der Arzt;doctor, physician;Der Arzt untersucht den Patienten.;The doctor examines the patient.
+der Arztbesuch;doctor's visit, visit to the doctor;Mein Arztbesuch ist morgen um 10 Uhr.;My doctor's visit is tomorrow at 10 o'clock.
+die Aufgabe;task, assignment, exercise;Ich habe meine Aufgabe schon erledigt.;I have already finished my task.
+die Aufmerksamkeit;attention, attentiveness;Bitte schenken Sie dem Vortrag Ihre volle Aufmerksamkeit.;Please give your full attention to the lecture.
+die Aufzucht;breeding, rearing, raising;Die Aufzucht von Küken erfordert viel Geduld.;The rearing of chicks requires a lot of patience.
+die Ausfahrt;exit (for vehicles), driveway;Die Ausfahrt ist nur für Mitarbeiter.;The exit is for employees only.
+die Aussprache;pronunciation, articulation;Deine Aussprache auf Deutsch ist sehr gut.;Your pronunciation in German is very good.
+das Auto;car, automobile;Mein Auto steht in der Garage.;My car is in the garage.
+der Automat;machine, vending machine, dispenser;Der Automat nimmt nur Münzen an.;The machine only accepts coins.
+die Bahn;train, railway, track;Wir fahren morgen mit der Bahn nach Berlin.;We are taking the train to Berlin tomorrow.
+die Bank;bank (financial), bench;Ich sitze gern auf der Bank im Park.;I like to sit on the bench in the park.
+das Basilikum;basil;Ich habe frischen Basilikum im Garten gepflanzt.;I planted fresh basil in the garden.
+die Bedeutung;meaning, significance, importance;Das Wort hat eine besondere Bedeutung.;The word has a special meaning.
+der Begleiter;companion, escort, attendant;Mein Hund ist mein ständiger Begleiter.;My dog is my constant companion.
+das Beispiel;example, instance;Kannst du mir ein Beispiel geben?;Can you give me an example?
+der Beruf;profession, occupation, job;Was ist dein Beruf?;What is your profession?
+der Besitzer;owner, proprietor;Der Besitzer des Hauses ist im Urlaub.;The owner of the house is on vacation.
+die Besserung;improvement, recovery;Ich wünsche dir gute Besserung!;I wish you a speedy recovery!
+der Besuch;visit, visitation;Wir bekommen heute Besuch von meinen Eltern.;We are having a visit from my parents today.
+der Besucher;visitor, guest;Der Zoo hatte gestern viele Besucher.;The zoo had many visitors yesterday.
+das Bild;picture, image, painting;Das Bild an der Wand ist sehr schön.;The picture on the wall is very beautiful.
+das Bisschen;bit, little, a little bit;Kann ich ein bisschen Zucker haben?;Can I have a little bit of sugar?
+das Brot;bread;Ich kaufe frisches Brot beim Bäcker.;I buy fresh bread at the bakery.
+die Brust;chest, breast;Sie hat Schmerzen in der Brust.;She has pain in her chest.
+das Buch;book;Ich lese ein interessantes Buch.;I am reading an interesting book.
+der Buchstabe;letter (of the alphabet);Das Wort beginnt mit dem Buchstaben A.;The word starts with the letter A.
+der Bus;bus;Der Bus kommt um acht Uhr.;The bus arrives at eight o'clock.
+die Busfahrerin;female bus driver;Die Busfahrerin ist sehr freundlich.;The (female) bus driver is very friendly.
+das Café;café, coffee shop;Wir treffen uns im Café.;We are meeting at the café.
+der Computer;computer;Mein Computer ist kaputt.;My computer is broken.
+die Dauer;duration, period;Die Dauer des Films beträgt zwei Stunden.;The duration of the film is two hours.
+Deutsche;German (female), German woman;Die Deutsche spricht drei Sprachen.;The German woman speaks three languages.
+der Dialog;dialogue, conversation;Der Dialog zwischen den Figuren ist spannend.;The dialogue between the characters is exciting.
+die Diskussion;discussion, debate;Die Diskussion über das neue Gesetz war sehr lebhaft.;The discussion about the new law was very lively.
+die Diät;diet;Viele Menschen machen im Januar eine Diät.;Many people go on a diet in January.
+das Dorf;village;Mein Großvater lebt in einem kleinen Dorf.;My grandfather lives in a small village.
+das Dosenfutter;canned food, tinned food;Für die Katze kaufe ich nur hochwertiges Dosenfutter.;I only buy high-quality canned food for the cat.
+der Durchschnitt;average, mean;Der Durchschnitt der Klasse war eine Zwei.;The class average was a B.
+der Durst;thirst;Nach dem Sport habe ich immer großen Durst.;I am always very thirsty after sports.
+das Duschen;to shower;Ich gehe morgens immer duschen.;I always take a shower in the morning.
+das Echt;real, genuine, really;Ist das eine echte Unterschrift von ihm?;Is that a real signature from him?
+der Eingang;entrance;Der Eingang zum Museum ist auf der linken Seite.;The entrance to the museum is on the left side.
+das Eisstadion;ice rink, ice stadium;Im Winter gehen wir oft ins Eisstadion.;In winter we often go to the ice rink.
+der Elefant;elephant;Im Zoo gibt es einen großen Elefanten.;There is a big elephant at the zoo.
+das Ende;end, finish;Am Ende des Films war ich traurig.;I was sad at the end of the movie.
+die Entzündung;inflammation, infection;Die Entzündung im Knie tut weh.;The inflammation in my knee hurts.
+das Ergebnis;result, outcome, score;Das Ergebnis der Prüfung war sehr gut.;The result of the exam was very good.
+die Erkältung;cold (illness);Ich habe eine starke Erkältung.;I have a bad cold.
+die Ernährung;nutrition, diet;Gesunde Ernährung ist wichtig.;Healthy nutrition is important.
+der Euro;euro;Das Buch kostet zehn Euro.;The book costs ten euros.
+der Extremsport;extreme sport;Extremsport ist nichts für jeden.;Extreme sport is not for everyone.
+das Fahrrad;bicycle, bike;Ich fahre jeden Tag mit dem Fahrrad zur Arbeit.;I ride my bike to work every day.
+die Fahrt;trip, ride, journey;Die Fahrt nach Berlin dauert drei Stunden.;The trip to Berlin takes three hours.
+die Familie;family, relatives;Meine Familie lebt in Berlin.;My family lives in Berlin.
+die Farbe;color, paint;Welche Farbe magst du am liebsten?;Which color do you like best?
+die Feder;feather, pen, spring;Der Vogel hat eine bunte Feder verloren.;The bird lost a colorful feather.
+das Fenster;window;Kannst du bitte das Fenster öffnen?;Can you please open the window?
+das Fernsehprogramm;TV program, television schedule;Was steht heute im Fernsehprogramm?;What's on the TV program today?
+das Fett;fat, grease;Butter enthält viel Fett.;Butter contains a lot of fat.
+das Fieber;fever;Das Kind hat hohes Fieber.;The child has a high fever.
+der Film;film, movie;Wir sehen heute Abend einen Film.;We're watching a movie tonight.
+der Fisch;fish;Ich esse gern Fisch zum Mittagessen.;I like to eat fish for lunch.
+der Flügel;wing, grand piano;Der Vogel breitet seine Flügel aus.;The bird spreads its wings.
+die Forschung;research, study;Die Forschung an neuen Medikamenten ist sehr wichtig.;Research on new medicines is very important.
+das Foto;photo, picture;Kannst du mir das Foto schicken?;Can you send me the photo?
+die Frage;question, query;Ich habe eine wichtige Frage.;I have an important question.
+die Freiheit;freedom, liberty;Jeder Mensch hat das Recht auf Freiheit.;Every person has the right to freedom.
+die Freizeit;free time, leisure;In meiner Freizeit lese ich gern Bücher.;I like to read books in my free time.
+die Freude;joy, pleasure, delight;Es macht mir große Freude, mit dir zu arbeiten.;It gives me great joy to work with you.
+der Freund;friend (male), boyfriend;Mein Freund hilft mir oft bei den Hausaufgaben.;My friend often helps me with homework.
+die Freundin;friend (female), girlfriend;Meine beste Freundin wohnt in Berlin.;My best friend lives in Berlin.
+die Frucht;fruit;Die Banane ist eine tropische Frucht.;The banana is a tropical fruit.
+das Futter;feed, food (for animals), fodder;Das Futter für die Katzen ist im Schrank.;The food for the cats is in the cupboard.
+das Futterkosten;feed costs, cost of feed, food expenses;Die Futterkosten für Pferde sind sehr hoch.;The feed costs for horses are very high.
+der Fußball;soccer, football;Am Samstag spielen wir Fußball im Park.;On Saturday we play soccer in the park.
+die Fährst;"drive, ride, go (second person singular of ""fahren"")";Wohin fährst du morgen?;Where are you going tomorrow?
+der Garten;garden, yard;Im Garten wachsen viele Blumen.;Many flowers grow in the garden.
+das Gebiss;teeth, denture, bit (horse equipment);Das Pferd trägt ein neues Gebiss.;The horse is wearing a new bit.
+der Geburtstag;birthday;Mein Geburtstag ist im Juli.;My birthday is in July.
+das Gefieder;plumage, feathers;Das Gefieder des Papageis ist bunt.;The parrot's plumage is colorful.
+das Gehege;enclosure, compound, pen;Die Kaninchen leben in einem großen Gehege.;The rabbits live in a large enclosure.
+der Geist;ghost, spirit, mind;Viele glauben, dass ein Geist im alten Haus wohnt.;Many believe that a ghost lives in the old house.
+das Geld;money;Ich habe heute kein Geld dabei.;I don't have any money with me today.
+das Gemüse;vegetable, vegetables;Ich esse gern frisches Gemüse.;I like to eat fresh vegetables.
+das Gericht;dish, court;Mein Lieblingsgericht ist Spaghetti Bolognese.;My favorite dish is spaghetti bolognese.
+die Gesamtsumme;total amount, grand total;Die Gesamtsumme beträgt 150 Euro.;The total amount is 150 euros.
+die Gesellschaft;society, company, association;Wir leben in einer modernen Gesellschaft.;We live in a modern society.
+das Gesetz;law, statute;Das neue Gesetz tritt morgen in Kraft.;The new law comes into effect tomorrow.
+der Gesprächspartner;conversation partner, interlocutor;Mein Gesprächspartner war sehr freundlich.;My conversation partner was very friendly.
+die Gesundheit;health, bless you;Gesundheit ist das Wichtigste im Leben.;Health is the most important thing in life.
+das Giraffen;giraffes;Im Zoo haben wir viele Giraffen gesehen.;We saw many giraffes at the zoo.
+das Gleichgewicht;balance, equilibrium;Sie hat ihr Gleichgewicht verloren und ist gefallen.;She lost her balance and fell.
+der Gott;God, deity;Viele Menschen glauben an Gott.;Many people believe in God.
+die Grammatik;grammar;Die Grammatik der deutschen Sprache ist manchmal kompliziert.;The grammar of the German language is sometimes complicated.
+die Grippe;flu, influenza;Im Winter bekommen viele Menschen die Grippe.;In winter, many people get the flu.
+der Grund;reason, cause, ground;Was ist der Grund für deine Entscheidung?;What is the reason for your decision?
+die Gruppe;group;Unsere Gruppe trifft sich jeden Montag.;Our group meets every Monday.
+die Gärtnerin;female gardener;Die Gärtnerin pflanzt neue Blumen im Park.;The (female) gardener is planting new flowers in the park.
+der Halter;holder, keeper;Der Halter des Hundes ist nicht zu Hause.;The owner of the dog is not at home.
+die Haltung;posture, attitude;Seine Haltung während des Gesprächs war sehr positiv.;His attitude during the conversation was very positive.
+der Hamster;hamster;Mein kleiner Bruder hat einen Hamster als Haustier.;My little brother has a hamster as a pet.
+die Hand;hand;Sie gab mir die Hand zur Begrüßung.;She shook my hand in greeting.
+das Handy;cell phone, mobile phone;Ich habe mein Handy zu Hause vergessen.;I forgot my cell phone at home.
+das Haus;house, home;Das Haus ist groß und alt.;The house is big and old.
+der Haushalt;household, budget;Im Haushalt helfen alle Familienmitglieder mit.;All family members help with the household.
+das Haustier;pet;Mein Lieblingshaustier ist eine Katze.;My favorite pet is a cat.
+die Haustierhaltung;pet keeping, pet ownership;Die Haustierhaltung erfordert viel Verantwortung.;Keeping pets requires a lot of responsibility.
+das Heft;notebook, booklet;Ich schreibe meine Hausaufgaben in mein Heft.;I write my homework in my notebook.
+die Heimat;homeland, home, native country;Deutschland ist meine Heimat.;Germany is my homeland.
+Heimhole;homecoming;Die Heimhole war sehr emotional für die Familie.;The homecoming was very emotional for the family.
+die Hilfe;help, assistance;Kannst du mir bitte Hilfe geben?;Can you please give me help?
+das Hobby;hobby, pastime;Mein Hobby ist das Fotografieren.;My hobby is photography.
+das Huhn;chicken, hen;Das Huhn legt jeden Tag ein Ei.;The chicken lays an egg every day.
+der Hund;dog;Der Hund läuft im Park.;The dog is running in the park.
+der Hunde;dogs;Viele Hunde spielen zusammen.;Many dogs are playing together.
+der Hundebesitzer;dog owner;Der Hundebesitzer füttert seinen Hund.;The dog owner feeds his dog.
+der Hundehalter;dog keeper, dog owner;Viele Hundehalter treffen sich am Wochenende.;Many dog owners meet on the weekend.
+der Hunger;hunger, appetite;Ich habe großen Hunger.;I am very hungry.
+die Härte;hardness, severity, harshness;Die Härte des Stahls ist beeindruckend.;The hardness of the steel is impressive.
+die Hürde;hurdle, obstacle;Er hat jede Hürde überwunden.;He overcame every hurdle.
+die Idee;idea;Das ist eine tolle Idee!;That is a great idea!
+die Impfung;vaccination, immunization;Die Impfung schützt vor Krankheiten.;The vaccination protects against diseases.
+die Information;information;Ich brauche mehr Information.;I need more information.
+das Insekt;insect;Das Insekt sitzt auf der Blume.;The insect is sitting on the flower.
+das Internet;internet;Ich benutze das Internet jeden Tag.;I use the internet every day.
+das Jahr;year;Das Jahr hat zwölf Monate.;The year has twelve months.
+Jugendlich;adolescent, youthful;Sie sieht sehr jugendlich aus.;She looks very youthful.
+der Kaffee;coffee;Morgens trinke ich gerne Kaffee.;I like to drink coffee in the morning.
+der Kampfsport;martial arts, combat sport;Er trainiert dreimal pro Woche Kampfsport.;He trains martial arts three times a week.
+die Katze;cat;Meine Katze schläft auf dem Sofa.;My cat is sleeping on the sofa.
+der Katzenbesitzer;cat owner;Der Katzenbesitzer füttert seine Tiere jeden Morgen.;The cat owner feeds his animals every morning.
+der Katzenfutter;cat food;Ich kaufe neues Katzenfutter im Supermarkt.;I buy new cat food at the supermarket.
+der Katzenhalter;cat owner, cat keeper;Viele Katzenhalter haben mehrere Tiere.;Many cat owners have several animals.
+die Kellnerin;waitress, female server;Die Kellnerin bringt uns die Speisekarte.;The waitress brings us the menu.
+der Kilometer;kilometer;Wir sind heute zehn Kilometer gelaufen.;We walked ten kilometers today.
+das Kind;child, kid;Das Kind spielt im Garten.;The child is playing in the garden.
+der Kiosk;kiosk, newsstand;Am Kiosk kaufe ich oft eine Zeitung.;I often buy a newspaper at the kiosk.
+die Klasse;class, grade;Unsere Klasse fährt nächste Woche ins Museum.;Our class is going to the museum next week.
+die Kleidung;clothes, clothing;Ich brauche neue Kleidung für den Winter.;I need new clothes for the winter.
+das Kleingeld;change, small coins;Haben Sie Kleingeld für den Automaten?;Do you have change for the machine?
+die Kleingruppe;small group;Wir arbeiten in einer Kleingruppe am Projekt.;We are working on the project in a small group.
+das Kleintier;small animal, pet;Im Tierheim gibt es viele Kleintiere.;There are many small animals at the animal shelter.
+der Kochkurs;cooking class, cookery course;Ich habe einen Kochkurs an der Volkshochschule gemacht.;I took a cooking class at the community college.
+der Kommentar;comment, remark;Ihr Kommentar war sehr hilfreich.;Your comment was very helpful.
+die Kommunikation;communication;Gute Kommunikation ist im Team sehr wichtig.;Good communication is very important in a team.
+die Konjunktion;conjunction;„Und“ ist eine häufige Konjunktion im Deutschen.;"""And"" is a common conjunction in German."
+der Kopf;head;Er hat Kopfschmerzen und legt sich hin.;He has a headache and is lying down.
+die Kopiervorlage;master copy, template;Die Lehrerin verteilt die Kopiervorlage an die Schüler.;The teacher hands out the template to the students.
+Kosten;costs, expenses;Die Kosten für das Projekt sind gestiegen.;The costs for the project have increased.
+der Kostenpunkt;cost item, price point;Der wichtigste Kostenpunkt ist die Miete.;The most important cost item is the rent.
+die Krankheit;illness, disease;Grippe ist eine häufige Krankheit im Winter.;Flu is a common illness in winter.
+der Krebs;cancer, crab;Sein Onkel leidet an Krebs.;His uncle suffers from cancer.
+die Krokodil;crocodile;Im Zoo haben wir ein großes Krokodil gesehen.;We saw a big crocodile at the zoo.
+der Kuchen;cake, pastry;Ich habe einen leckeren Kuchen gebacken.;I baked a delicious cake.
+der Kurs;course, class;Sie besucht einen Spanischkurs an der Volkshochschule.;She is attending a Spanish course at the community college.
+die Köchin;female cook, chef;Die Köchin bereitet das Abendessen zu.;The cook is preparing dinner.
+der Körper;body;Sport ist gut für den Körper.;Exercise is good for the body.
+das Land;country, land;Deutschland ist ein schönes Land.;Germany is a beautiful country.
+die Lehrerin;female teacher;Meine Lehrerin erklärt die Grammatik sehr gut.;My teacher explains the grammar very well.
+das Leid;sorrow, suffering, pain;Es tut mir leid, dass ich zu spät bin.;I'm sorry that I'm late.
+die Lektion;lesson;Wir haben heute eine neue Lektion gelernt.;We learned a new lesson today.
+die Lesekompetenz;reading comprehension, literacy;Die Lesekompetenz der Schüler hat sich verbessert.;The students' reading comprehension has improved.
+der Liebhaber;lover, enthusiast, aficionado;Er ist ein großer Kunstliebhaber.;He is a great art lover.
+das Lieblingsessen;favorite food, favorite dish;Mein Lieblingsessen ist Pizza.;My favorite food is pizza.
+die Luft;air;Die Luft ist heute sehr frisch.;The air is very fresh today.
+die Lungenentzündung;pneumonia;Er liegt wegen einer Lungenentzündung im Krankenhaus.;He is in the hospital because of pneumonia.
+die Länge;length;Die Länge des Flusses beträgt 300 Kilometer.;The length of the river is 300 kilometers.
+die Lösung;solution, answer;Wir haben noch keine Lösung für das Problem gefunden.;We haven't found a solution to the problem yet.
+das Mahl;meal, feast;Das Abendmahl war sehr lecker.;The evening meal was very tasty.
+Mal;time, occasion;Ich war schon einmal in Berlin.;I have been to Berlin once.
+die Mama;mom, mum;Meine Mama backt die besten Kuchen.;My mom bakes the best cakes.
+die Maus;mouse;Die Maus läuft schnell über das Feld.;The mouse runs quickly across the field.
+das Medikament;medicine, medication, drug;Der Arzt hat mir ein neues Medikament verschrieben.;The doctor prescribed me a new medicine.
+Meinst;mean/think/suppose;Was meinst du dazu?;What do you think about it?
+die Meinung;opinion/view;Ich habe eine andere Meinung.;I have a different opinion.
+das Meinungsforschungsinstitut;opinion research institute/polling institute;Das Meinungsforschungsinstitut hat eine Umfrage durchgeführt.;The polling institute conducted a survey.
+der Mensch;human/person;Er ist ein netter Mensch.;He is a nice person.
+die Miete;rent;Die Miete ist diesen Monat gestiegen.;The rent increased this month.
+die Milliarde;billion;Das Unternehmen hat eine Milliarde Euro verdient.;The company earned a billion euros.
+die Minute;minute;Ich brauche noch eine Minute.;I need another minute.
+der Mitkommst;come along/join (you);Kommst du heute Abend mit?;Are you coming along tonight?
+der Mitschüler;classmate/fellow student;Mein Mitschüler hilft mir oft bei den Hausaufgaben.;My classmate often helps me with the homework.
+der Mittag;noon/midday/lunchtime;Wir treffen uns am Mittag.;We’ll meet at noon.
+die Mitteilung;message, communication, notice;Ich habe gestern eine wichtige Mitteilung erhalten.;I received an important message yesterday.
+der Mittwoch;Wednesday;Am Mittwoch habe ich einen Termin beim Arzt.;I have a doctor's appointment on Wednesday.
+der Monat;month;Wir fahren nächsten Monat in den Urlaub.;We are going on vacation next month.
+die Morgengymnastik;morning exercise, morning gymnastics;Jeden Tag mache ich Morgengymnastik im Park.;Every day I do morning exercise in the park.
+die Musik;music;Ich höre gern klassische Musik.;I like listening to classical music.
+die Mutter;mother;Meine Mutter backt den besten Kuchen.;My mother bakes the best cake.
+die Möglichkeit;possibility, opportunity, option;Du hast die Möglichkeit, ins Ausland zu gehen.;You have the opportunity to go abroad.
+das Nachbarhaus;neighboring house, next-door house;Im Nachbarhaus wohnt eine freundliche Familie.;A friendly family lives in the neighboring house.
+der Nachteil;disadvantage, drawback;Ein Nachteil dieses Autos ist der hohe Verbrauch.;A disadvantage of this car is the high consumption.
+die Nahrung;food, nourishment, nutrition;Gesunde Nahrung ist wichtig für Kinder.;Healthy food is important for children.
+der Name;name;Wie ist dein Name?;What is your name?
+der Nebenjob;part-time job, side job;Ich habe einen Nebenjob im Café.;I have a part-time job at the café.
+der Neid;envy, jealousy;Sein Erfolg weckt Neid bei vielen.;His success arouses envy in many people.
+der Nudel;noodle, pasta;Ich esse gern Nudeln mit Tomatensauce.;I like to eat noodles with tomato sauce.
+das Obst;fruit;Obst ist gesund und lecker.;Fruit is healthy and tasty.
+das Ohr;ear;Mein Ohr tut weh.;My ear hurts.
+die Ohrenentzündung;ear infection;Das Kind hat eine Ohrenentzündung.;The child has an ear infection.
+die Option;option, choice;Du hast die Option, später zu kommen.;You have the option to come later.
+der Ort;place, location, town;Das ist ein schöner Ort zum Entspannen.;That is a nice place to relax.
+der Park;park;Wir treffen uns im Park.;We are meeting in the park.
+die Pause;break, pause, recess;Wir machen jetzt eine kurze Pause.;We are taking a short break now.
+die Person;person, individual;Jede Person muss ein Ticket kaufen.;Each person must buy a ticket.
+die Pfanne;pan, frying pan;Die Pfanne steht auf dem Herd.;The pan is on the stove.
+der Pinguine;penguins;Im Zoo haben wir viele Pinguine gesehen.;We saw many penguins at the zoo.
+das Plakat;poster, billboard;Das Plakat hängt an der Wand.;The poster is hanging on the wall.
+der Platz;place, square, seat;Ist dieser Platz noch frei?;Is this seat still free?
+das Problem;problem, issue;Wir haben ein technisches Problem.;We have a technical problem.
+der Profisportler;professional athlete;Ein Profisportler trainiert jeden Tag.;A professional athlete trains every day.
+das Projekt;project;Das neue Projekt startet nächste Woche.;The new project starts next week.
+die Projektarbeit;project work, project assignment;Wir müssen eine Projektarbeit in Biologie machen.;We have to do a project assignment in biology.
+das Prozent;percent, percentage;Nur fünf Prozent der Schüler haben die Prüfung bestanden.;Only five percent of the students passed the exam.
+die Prozentzahl;percentage, percent figure;Die Prozentzahl der Arbeitslosen ist gesunken.;The percentage of unemployed people has decreased.
+die Präferenz;preference;Ich habe eine klare Präferenz für italienisches Essen.;I have a clear preference for Italian food.
+die Präsentation;presentation;Die Präsentation beginnt um neun Uhr.;The presentation starts at nine o'clock.
+der Quark;curd cheese, quark;Zum Frühstück esse ich gern Quark mit Obst.;I like to eat quark with fruit for breakfast.
+der Quatsch;nonsense, rubbish;Das ist doch totaler Quatsch!;That's complete nonsense!
+die Quelle;source, spring;Die Quelle des Flusses liegt im Gebirge.;The source of the river is in the mountains.
+der Rabatt;discount, rebate;Auf dieses Produkt gibt es heute zehn Prozent Rabatt.;There is a ten percent discount on this product today.
+das Rad;wheel, bike;Mein Rad ist gestern kaputt gegangen.;My bike broke down yesterday.
+die Ration;ration;Jeder Soldat bekam eine Ration Wasser.;Each soldier received a ration of water.
+der Ratschlag;advice, suggestion, counsel;Kannst du mir einen Ratschlag geben?;Can you give me some advice?
+das Recht;right, law, justice;Du hast das Recht, hier zu sein.;You have the right to be here.
+das Redemittel;useful phrase, expression;Redemittel helfen beim Schreiben von Aufsätzen.;Useful phrases help when writing essays.
+die Regel;rule, regulation;Diese Regel gilt für alle.;This rule applies to everyone.
+die Reihe;row, series, line;Bitte stellen Sie sich in einer Reihe auf.;Please line up in a row.
+die Reise;journey, trip, travel;Die Reise nach Italien war fantastisch.;The trip to Italy was fantastic.
+Reisend;traveler, travelling;Die reisenden Studenten besuchten viele Länder.;The traveling students visited many countries.
+der Rekord;record, best performance;Er hat einen neuen Rekord aufgestellt.;He set a new record.
+die Rolle;role, part, roll;Sie spielt die Hauptrolle im Film.;She plays the leading role in the movie.
+der Rucksäcke;backpacks, rucksacks;Die Schüler tragen ihre Rucksäcke zur Schule.;The students carry their backpacks to school.
+der Ruf;call, reputation, shout;Sein Ruf an der Universität ist ausgezeichnet.;His reputation at the university is excellent.
+der Saft;juice, sap;Zum Frühstück trinke ich immer ein Glas Saft.;I always drink a glass of juice for breakfast.
+der Salat;salad, lettuce;Zum Abendessen gibt es heute Salat.;There is salad for dinner today.
+das Salz;salt;Kannst du mir bitte das Salz reichen?;Can you please pass me the salt?
+der Sand;sand;Die Kinder spielen gerne im Sand.;The children like to play in the sand.
+der Satz;sentence, set, phrase;Schreibe bitte einen Satz auf Deutsch.;Please write a sentence in German.
+die Satzreihe;sentence sequence, series of sentences;Die Satzreihe ist grammatisch korrekt.;The sentence sequence is grammatically correct.
+der Schlamm;mud, sludge;Nach dem Regen war der Weg voller Schlamm.;After the rain, the path was full of mud.
+der Schlittschuh;ice skate;Im Winter laufe ich gerne Schlittschuh.;I like to go ice skating in winter.
+der Schluss;end, conclusion, closure;Am Schluss der Geschichte waren alle glücklich.;At the end of the story, everyone was happy.
+die Schreibkompetenz;writing skills, writing competence;Ihre Schreibkompetenz hat sich im letzten Jahr deutlich verbessert.;Her writing skills have improved significantly over the past year.
+der Schulbus;school bus;Der Schulbus kommt jeden Morgen um sieben Uhr.;The school bus arrives every morning at seven o'clock.
+die Schule;school;Die Schule beginnt um acht Uhr.;School starts at eight o'clock.
+die Schulfreundin;school friend (female), classmate (female);Meine Schulfreundin hilft mir oft bei den Hausaufgaben.;My school friend often helps me with my homework.
+der Schulweg;way to school, route to school;Der Schulweg ist etwa zwei Kilometer lang.;The way to school is about two kilometers long.
+der Schwanz;tail, queue;Die Katze hat einen langen Schwanz.;The cat has a long tail.
+Schwarz;black;Er trägt heute ein schwarzes Hemd.;He is wearing a black shirt today.
+das Schwimmbad;swimming pool;Im Sommer gehe ich oft ins Schwimmbad.;I often go to the swimming pool in summer.
+der Schüler;pupil (male), student (male);Der Schüler liest ein Buch.;The (male) student is reading a book.
+die Schülerin;pupil (female), student (female);Die Schülerin schreibt einen Aufsatz.;The (female) student is writing an essay.
+die Schülerzeitung;school newspaper, student newspaper;Die Schülerzeitung berichtet über das Schulfest.;The school newspaper reports about the school festival.
+die Seite;page, side;Bitte schlag die Seite 12 im Buch auf.;Please open page 12 in the book.
+das Sieb;sieve, strainer;Sie benutzt ein Sieb, um die Nudeln abzugießen.;She uses a sieve to drain the pasta.
+der Sommer;summer;Im Sommer fahren wir ans Meer.;In summer we go to the sea.
+die Soße;sauce, gravy;Magst du Soße auf deinen Kartoffeln?;Do you like sauce on your potatoes?
+der Spaß;fun;Wir hatten viel Spaß im Freizeitpark.;We had a lot of fun at the amusement park.
+das Spiel;game, play;Das Spiel beginnt um 16 Uhr.;The game starts at 4 pm.
+der Spielplatz;playground;Die Kinder spielen auf dem Spielplatz.;The children are playing on the playground.
+die Spinne;spider;Eine große Spinne sitzt an der Wand.;A big spider is sitting on the wall.
+der Sport;sport, exercise;Sport ist wichtig für die Gesundheit.;Sport is important for health.
+der Sportler;athlete, sportsman;Der Sportler trainiert jeden Tag.;The athlete trains every day.
+der Sportplatz;sports field, sports ground;Die Kinder spielen Fußball auf dem Sportplatz.;The children are playing soccer on the sports field.
+das Sporttreiben;to do sports, to exercise;Viele Menschen möchten mehr Sporttreiben.;Many people want to do more sports.
+der Sportunterricht;physical education, PE class;Im Sportunterricht lernen wir verschiedene Sportarten.;In PE class, we learn different sports.
+die Sprache;language, speech;Welche Sprache sprichst du?;Which language do you speak?
+das Sprachinstitut;language institute, language school;Sie arbeitet in einem Sprachinstitut.;She works at a language institute.
+der Sprachkurs;language course, language class;Ich habe einen Spanisch-Sprachkurs besucht.;I attended a Spanish language course.
+der Sprichwörter;proverbs, sayings;Deutsche Sprichwörter sind oft sehr weise.;German proverbs are often very wise.
+die Stadtlandschaft;urban landscape, cityscape;Die Stadtlandschaft verändert sich ständig.;The urban landscape is constantly changing.
+der Stadtteil;district, neighborhood, part of town;Wir wohnen in einem ruhigen Stadtteil.;We live in a quiet district.
+die Station;station, stop, ward;Wir steigen an der nächsten Station aus.;We get off at the next station.
+die Stelle;place, spot, position;An dieser Stelle dürfen Sie nicht parken.;You are not allowed to park at this spot.
+die Straße;street, road;Die Kinder spielen auf der Straße.;The children are playing in the street.
+die Straßenbahn;tram, streetcar;Die Straßenbahn kommt alle zehn Minuten.;The tram comes every ten minutes.
+die Strecke;route, distance, stretch;Die Strecke zwischen den Städten ist sehr lang.;The distance between the cities is very long.
+der Stress;stress, pressure;Ich habe im Moment viel Stress bei der Arbeit.;I have a lot of stress at work at the moment.
+das Studium;studies, university course, degree;Er hat sein Studium in Berlin begonnen.;He started his studies in Berlin.
+die Stunde;hour, lesson, class;Die Stunde dauert sechzig Minuten.;The hour lasts sixty minutes.
+das Stück;piece, bit, slice;Möchtest du ein Stück Kuchen?;Would you like a piece of cake?
+die Superidee;great idea, brilliant idea;Das ist eine Superidee!;That is a great idea!
+die Tabelle;table, chart, schedule;Die Tabelle zeigt die Ergebnisse des Spiels.;The table shows the results of the game.
+der Tanzkurs;dance course, dance class;Wir haben uns für einen Tanzkurs angemeldet.;We signed up for a dance course.
+die Tasche;bag, purse, pocket;Meine Tasche ist sehr schwer heute.;My bag is very heavy today.
+das Taschengeld;pocket money, allowance;Jeden Monat bekomme ich Taschengeld von meinen Eltern.;Every month I get pocket money from my parents.
+die Taste;key, button;Drücke die Taste, um das Gerät einzuschalten.;Press the button to turn on the device.
+der Tee;tea;Möchtest du eine Tasse Tee?;Would you like a cup of tea?
+der Teil;part, section, piece;Der schwierigste Teil der Prüfung war die Grammatik.;The hardest part of the exam was the grammar.
+der Teilnehmer;participant, attendee;Die Teilnehmer des Kurses sind sehr motiviert.;The participants of the course are very motivated.
+das Tennis;tennis;Am Wochenende spiele ich Tennis mit meinen Freunden.;On the weekend I play tennis with my friends.
+der Tennisplatz;tennis court;Der Tennisplatz ist heute Nachmittag frei.;The tennis court is free this afternoon.
+das Thema;topic, subject, theme;Das Thema des Vortrags war Umweltschutz.;The topic of the lecture was environmental protection.
+das Ticket;ticket, pass;Ich habe ein Ticket für das Konzert gekauft.;I bought a ticket for the concert.
+das Tier;animal;Im Zoo gibt es viele verschiedene Tiere.;There are many different animals in the zoo.
+die Tierart;animal species, species;Der Panda ist eine bedrohte Tierart.;The panda is an endangered species.
+der Tierarzt;veterinarian, vet;Der Tierarzt untersucht die kranke Katze.;The veterinarian examines the sick cat.
+das Tierchen;little animal, critter;Im Garten habe ich ein kleines Tierchen gefunden.;I found a little critter in the garden.
+das Tierfutter;animal feed, pet food;Wir müssen neues Tierfutter für den Hund kaufen.;We need to buy new pet food for the dog.
+die Tierhandlung;pet shop, pet store;In der Tierhandlung gibt es viele bunte Fische.;There are many colorful fish in the pet shop.
+das Tierheim;animal shelter;Der Hund wurde aus dem Tierheim adoptiert.;The dog was adopted from the animal shelter.
+die Tierpflegerin;animal keeper, zookeeper;Die Tierpflegerin füttert jeden Morgen die Löwen.;The animal keeper feeds the lions every morning.
+die Tiersendung;animal program, animal show;Am Sonntag läuft eine interessante Tiersendung im Fernsehen.;On Sunday, there is an interesting animal program on TV.
+der Tiger;tiger;Im Zoo gibt es einen seltenen weißen Tiger.;There is a rare white tiger at the zoo.
+der Tipp;tip, hint, advice;Kannst du mir einen Tipp für das Spiel geben?;Can you give me a tip for the game?
+der Tisch;table;Der Tisch im Esszimmer ist aus Holz.;The table in the dining room is made of wood.
+das Tischtennis;table tennis, ping pong;Wir spielen jeden Freitag Tischtennis.;We play table tennis every Friday.
+das Training;training, practice;Das Training beginnt um 18 Uhr.;The training starts at 6 p.m.
+das Trainingsgerät;training equipment, exercise machine;Das neue Trainingsgerät ist sehr effektiv.;The new training equipment is very effective.
+die Trauer;grief, mourning, sorrow;Nach dem Verlust ihres Hundes war sie in tiefer Trauer.;After losing her dog, she was in deep grief.
+der Treff;meeting place, hangout;Der Jugend-Treff ist jeden Mittwoch geöffnet.;The youth hangout is open every Wednesday.
+die Tür;door, gate;Die Tür ist offen.;The door is open.
+die Umfrage;survey, poll;Wir haben an einer Umfrage teilgenommen.;We took part in a survey.
+der Unterrichtsbeginn;start of lessons, beginning of class;Der Unterrichtsbeginn ist um acht Uhr.;The start of lessons is at eight o'clock.
+die Variante;variant, version, alternative;Diese Variante ist günstiger.;This version is cheaper.
+der Vergleich;comparison, analogy;Ein Vergleich zeigt die Unterschiede.;A comparison shows the differences.
+das Verkehrsmittel;means of transport, vehicle;Welches Verkehrsmittel benutzt du zur Arbeit?;Which means of transport do you use to get to work?
+das Video;video;Ich habe ein lustiges Video gesehen.;I saw a funny video.
+das Viertel;quarter, district, fourth;Wir wohnen in einem ruhigen Viertel.;We live in a quiet district.
+der Vorbehalt;reservation, caveat, condition;Ich stimme nur mit Vorbehalt zu.;I agree only with reservations.
+das Vorbeifahren;to drive past, to pass by;Wir mussten am Unfallort vorbeifahren.;We had to drive past the accident site.
+die Vorstellung;idea, introduction, performance;Ich habe keine Vorstellung, wie das funktioniert.;I have no idea how that works.
+der Vorteil;advantage, benefit;Der neue Job hat viele Vorteile.;The new job has many advantages.
+die Wahl;choice, election, selection;Die Wahl des Präsidenten findet morgen statt.;The election of the president takes place tomorrow.
+das Wasser;water;Kann ich bitte ein Glas Wasser haben?;Can I have a glass of water, please?
+die Website;website, webpage;Die Firma hat eine neue Website erstellt.;The company has created a new website.
+der Weg;way, path, route;Welcher Weg führt zum Bahnhof?;Which way leads to the train station?
+die Werbung;advertising, advertisement, commercial;Im Fernsehen läuft zu viel Werbung.;There is too much advertising on TV.
+das Wetter;weather;Das Wetter ist heute sehr schön.;The weather is very nice today.
+der Winter;winter;Im Winter schneit es oft.;It often snows in winter.
+der Wirtschaftsfaktor;economic factor;Tourismus ist ein wichtiger Wirtschaftsfaktor.;Tourism is an important economic factor.
+die Woche;week;Ich fahre nächste Woche nach Berlin.;I am going to Berlin next week.
+die Wohnung;apartment, flat;Meine Wohnung ist im dritten Stock.;My apartment is on the third floor.
+das Wort;word;Kannst du das Wort bitte buchstabieren?;Can you please spell the word?
+die Wortfolge;sequence of words, word order;Die Wortfolge im Deutschen ist manchmal schwierig.;The sequence of words in German is sometimes difficult.
+das Wortmaterial;word material, lexical material;Das Wortmaterial in diesem Text ist anspruchsvoll.;The lexical material in this text is demanding.
+der Wortschatz;vocabulary, lexicon;Mein englischer Wortschatz ist ziemlich groß.;My English vocabulary is quite large.
+die Wortverbindung;word combination, collocation;„Ins Bett gehen“ ist eine häufige Wortverbindung.;"""Go to bed"" is a common word combination."
+die Wärme;warmth, heat;Die Wärme der Sonne tut gut.;The warmth of the sun feels good.
+die Zahl;number, figure;Die Zahl der Teilnehmer steigt jedes Jahr.;The number of participants increases every year.
+die Zeit;time;Ich habe heute keine Zeit.;I don't have time today.
+die Zeitschrift;magazine, journal;Ich lese jeden Monat eine neue Zeitschrift.;I read a new magazine every month.
+die Ziege;goat;Die Ziege frisst Gras auf der Wiese.;The goat is eating grass in the meadow.
+das Zimmer;room;Mein Zimmer ist sehr groß und hell.;My room is very large and bright.
+der Zoo;zoo;Wir gehen am Wochenende in den Zoo.;We are going to the zoo on the weekend.
+der Zoobesucher;zoo visitor;Die Zoobesucher beobachten die Löwen.;The zoo visitors are watching the lions.
+der Zucker;sugar;Ich nehme keinen Zucker in meinen Tee.;I don't take sugar in my tea.
+der Zug;train;Der Zug fährt um acht Uhr ab.;The train leaves at eight o'clock.
+der Zusatzartikel;additional item, supplementary article;Der Zusatzartikel kostet extra.;The additional item costs extra.
+die Zutat;ingredient;Welche Zutat fehlt im Kuchen?;Which ingredient is missing in the cake?
+die Zwiebel;onion;Ich schneide eine Zwiebel für das Abendessen.;I am chopping an onion for dinner.
+aber;but, however;Ich wollte kommen, aber ich war krank.;I wanted to come, but I was sick.
+allein;alone, only;Sie lebt allein in einer kleinen Wohnung.;She lives alone in a small apartment.
+als;as, when, than;Er arbeitet als Lehrer.;He works as a teacher.
+angeben;to state, to indicate, to boast;Bitte geben Sie Ihren Namen an.;Please state your name.
+anschaffen;to purchase, to acquire;Wir wollen uns ein neues Auto anschaffen.;We want to purchase a new car.
+auch;also, too, even;Ich komme auch zur Party.;I am also coming to the party.
+auf;on, onto, at;Das Buch liegt auf dem Tisch.;The book is on the table.
+aus;from, out of;Sie kommt aus Deutschland.;She comes from Germany.
+außerdem;besides, furthermore, moreover;Außerdem habe ich keine Zeit.;Besides, I have no time.
+befragen;to question, to interview, to survey;Der Polizist befragte den Zeugen.;The police officer questioned the witness.
+bei;at, with, near;Ich war gestern bei meiner Freundin.;I was at my girlfriend's place yesterday.
+beide;both;Beide Kinder spielen im Garten.;Both children are playing in the garden.
+beliefen;amounted to, totaled;Die Kosten beliefen sich auf 500 Euro.;The costs amounted to 500 euros.
+bequemer;more comfortable;Dieses Sofa ist bequemer als das andere.;This sofa is more comfortable than the other one.
+besitzen;to own, to possess;Sie besitzen ein großes Haus am See.;They own a big house by the lake.
+bestimmen;to determine, to decide;Du kannst selbst bestimmen, was du essen möchtest.;You can decide for yourself what you want to eat.
+billig;cheap, inexpensive;Das Hemd war sehr billig.;The shirt was very cheap.
+bitte;please, you're welcome;Könnten Sie mir bitte helfen?;Could you please help me?
+blasen;to blow;Der Wind bläst heute sehr stark.;The wind is blowing very strongly today.
+blendend;dazzling, brilliant, splendid;Mir geht es blendend, danke!;I'm doing brilliantly, thank you!
+böse;angry, evil, mad;Er ist heute wirklich böse auf mich.;He is really angry with me today.
+dafür;for that, in favor of it;Ich bin dafür, dass wir früher gehen.;I am in favor of us leaving earlier.
+dagegen;against it, on the other hand;Viele sind dagegen, das Gesetz zu ändern.;Many are against changing the law.
+dank;thanks to, due to;Dank deiner Hilfe habe ich es geschafft.;Thanks to your help, I made it.
+dann;then, after that;Wir essen und dann gehen wir spazieren.;We eat and then we go for a walk.
+darüber;about it, over it;Wir haben lange darüber gesprochen.;We talked about it for a long time.
+dass;that (conjunction);Ich weiß, dass du müde bist.;I know that you are tired.
+davon;of it, from it, about it;Ich habe nichts davon gewusst.;I didn't know anything about it.
+dazu;to it, in addition, for that;Hast du noch etwas dazu zu sagen?;Do you have anything to add to that?
+denn;because, for;Ich bleibe zu Hause, denn ich bin krank.;I am staying at home because I am sick.
+deshalb;therefore, that's why, for this reason;Es regnet, deshalb bleibe ich zu Hause.;It's raining, therefore I'm staying at home.
+deutlich;clear, distinct, obvious;Sie sprach sehr deutlich, damit alle sie verstehen konnten.;She spoke very clearly so that everyone could understand her.
+dir;to you (informal, dative);Ich gebe dir das Buch morgen.;I will give you the book tomorrow.
+drei;three;Ich habe drei Geschwister.;I have three siblings.
+dritter;third;Er kam als dritter ins Ziel.;He finished third.
+ein;a, an, one;Ich habe ein Auto gekauft.;I bought a car.
+erhöhen;to increase, to raise;Wir müssen die Preise erhöhen.;We have to increase the prices.
+erschrocken;frightened, startled, shocked;Sie war erschrocken, als sie das laute Geräusch hörte.;She was frightened when she heard the loud noise.
+erster;first;Sie war die erste im Ziel.;She was the first at the finish.
+erziehen;to educate, to raise, to bring up;Eltern müssen ihre Kinder gut erziehen.;Parents must raise their children well.
+filtern;to filter, to strain;Wir müssen das Wasser filtern, bevor wir es trinken.;We need to filter the water before we drink it.
+folgen;to follow;Bitte folgen Sie mir.;Please follow me.
+fragen;to ask, to inquire;Darf ich Sie etwas fragen?;May I ask you something?
+froh;happy, glad, pleased;Ich bin froh, dich zu sehen.;I am happy to see you.
+fünfte;fifth;Heute ist der fünfte Tag der Reise.;Today is the fifth day of the trip.
+für;for;Das Geschenk ist für dich.;The present is for you.
+ganz;whole, entire, quite;Ich habe den ganzen Kuchen gegessen.;I ate the whole cake.
+gar;at all, really, even;Das ist gar nicht so schwer.;That is not difficult at all.
+gelten;to apply, to be valid, to count;Die Regeln gelten für alle.;The rules apply to everyone.
+genug;enough, sufficient;Hast du genug Geld dabei?;Do you have enough money with you?
+gering;low, slight, small;Die Gefahr ist nur gering.;The danger is only slight.
+gesamteuropäisch;pan-European, all-European;Die gesam­teuropäische Zusammenarbeit ist wichtig.;Pan-European cooperation is important.
+giftig;poisonous, toxic, venomous;Die Pflanze ist giftig.;The plant is poisonous.
+groß;big, large, tall;Das Haus ist sehr groß.;The house is very big.
+halb;half;Ich habe nur eine halbe Stunde Zeit.;I only have half an hour.
+handeln;to act, to deal, to trade;Wir müssen jetzt schnell handeln.;We must act quickly now.
+hier;here;Komm bitte hierher!;Please come here!
+husten;to cough;Er musste die ganze Nacht husten.;He had to cough all night.
+ich;I;Ich gehe heute ins Kino.;I am going to the cinema today.
+ihn;him;Ich habe ihn gestern gesehen.;I saw him yesterday.
+inzwischen;meanwhile/in the meantime;Ich habe inzwischen meine Hausaufgaben gemacht.;I have done my homework in the meantime.
+jedoch;however/yet;Es regnete, jedoch gingen wir spazieren.;It was raining, however, we went for a walk.
+joggen;to jog;Ich gehe jeden Morgen im Park joggen.;I go jogging in the park every morning.
+kaum;hardly/barely;Ich habe heute kaum geschlafen.;I have hardly slept today.
+kein;no/not any;Ich habe kein Geld dabei.;I don't have any money with me.
+knapp;scarce/barely/almost;Das Benzin ist knapp geworden.;Gasoline has become scarce.
+kümmern;to take care of;Kannst du dich um die Katze kümmern?;Can you take care of the cat?
+lediglich;only/merely;Er ist lediglich ein Freund.;He is only a friend.
+letzter;last;Am letzten Wochenende war ich krank.;I was sick last weekend.
+lies;read (imperative, singular);Lies das Buch bis morgen!;Read the book by tomorrow!
+man;one, you, people;Man sagt, dass Übung den Meister macht.;People say that practice makes perfect.
+mehr;more;Ich möchte mehr Wasser, bitte.;I would like more water, please.
+mein;my;Das ist mein Buch.;That is my book.
+mich;me, myself;Kannst du mich hören?;Can you hear me?
+mieten;to rent, to hire;Wir möchten ein Auto mieten.;We would like to rent a car.
+mir;me, to me (dative);Es geht mir gut.;I am fine.
+mit;with;Kommst du mit uns?;Are you coming with us?
+müssen;must, have to;Ich muss morgen früh aufstehen.;I have to get up early tomorrow.
+nach;after, to;Wir fahren nach Berlin.;We are going to Berlin.
+nachdenken;to think about, to reflect;Ich muss darüber nachdenken.;I have to think about it.
+neugeboren;newborn, newly born;Das neugeborene Baby schläft viel.;The newborn baby sleeps a lot.
+nicht;not, no;Ich habe heute nicht genug Zeit.;I do not have enough time today.
+noch;still, yet, another;Hast du noch Fragen?;Do you still have questions?
+nur;only, just;Ich habe nur einen Euro.;I have only one euro.
+oder;or;Möchtest du Tee oder Kaffee?;Would you like tea or coffee?
+ohne;without;Er geht nie ohne seinen Hund spazieren.;He never goes for a walk without his dog.
+pflegen;to care for, to nurse, to maintain;Sie pflegt ihre kranke Mutter zu Hause.;She cares for her sick mother at home.
+putzen;to clean, to brush;Ich muss heute das Bad putzen.;I have to clean the bathroom today.
+rangieren;to shunt, to rank, to maneuver;Die Lokomotive rangiert die Waggons.;The locomotive shunts the wagons.
+rund;round, about, approximately;Das Rad ist rund.;The wheel is round.
+rutschen;to slip, to slide;Das Kind rutscht die Rutsche hinunter.;The child slides down the slide.
+rücken;to move, to shift;Kannst du bitte ein Stück nach rechts rücken?;Can you please move a bit to the right?
+schicken;to send;Ich schicke dir morgen eine E-Mail.;I will send you an email tomorrow.
+schon;already, yet, really;Bist du schon fertig?;Are you finished already?
+sehr;very;Das Essen ist sehr lecker.;The food is very delicious.
+sich;oneself, themselves;Er freut sich auf den Urlaub.;He is looking forward to the vacation.
+sicherlich;certainly, surely;Das wird sicherlich klappen.;That will certainly work.
+sobald;as soon as;Sobald ich Zeit habe, rufe ich dich an.;As soon as I have time, I'll call you.
+solcher;such, like that;Solche Probleme hatte ich auch.;I had such problems too.
+stabil;stable, sturdy;Das Regal ist sehr stabil.;The shelf is very sturdy.
+stark;strong, powerful;Er ist ein sehr starker Mann.;He is a very strong man.
+streng;strict, severe;Unsere Lehrerin ist sehr streng.;Our teacher is very strict.
+trauen;to trust, to dare;Ich traue ihm nicht mehr.;I don't trust him anymore.
+treu;loyal, faithful;Mein Hund ist mir immer treu geblieben.;My dog has always been loyal to me.
+ukrainisch;Ukrainian;Sie spricht fließend ukrainisch.;She speaks Ukrainian fluently.
+umsonst;for free, in vain;Die Tickets waren umsonst.;The tickets were free.
+unkompliziert;uncomplicated, easygoing;Sie ist eine sehr unkomlizierte Person.;She is a very easygoing person.
+unwichtig;unimportant, insignificant;Das ist jetzt unwichtig.;That is unimportant now.
+vergehen;to pass (time), to elapse;Die Zeit vergeht schnell.;Time passes quickly.
+verschieden;different, various;Wir haben verschiedene Meinungen.;We have different opinions.
+versprechen;to promise, to vow;Ich kann dir nichts versprechen.;I can't promise you anything.
+viel;much, a lot, many;Er hat viel Arbeit heute.;He has a lot of work today.
+vieler;many (of);Vieler seiner Freunde sind schon gegangen.;Many of his friends have already left.
+von;of, from, by;Das Geschenk ist von meiner Mutter.;The present is from my mother.
+vor;in front of, before, ago;Er steht vor der Tür.;He is standing in front of the door.
+wahrscheinlich;probably, likely;Es wird wahrscheinlich regnen.;It will probably rain.
+was;what, something;Was machst du heute Abend?;What are you doing this evening?
+weit;far, wide;Die Schule ist weit von hier entfernt.;The school is far from here.
+weißen;to whiten, to bleach;Sie wollen die Wände weißen.;They want to whiten the walls.
+welcher;which;Welcher Film läuft heute im Kino?;Which movie is playing at the cinema today?
+wenn;when, if;Wenn es regnet, bleiben wir zu Hause.;If it rains, we stay at home.
+wer;who;Wer hat das gesagt?;Who said that?
+wie;how, like, as;Wie geht es dir?;How are you?
+zubereitet;prepared, cooked;Das Essen wurde frisch zubereitet.;The food was freshly prepared.
+zulegen;gain, put on, acquire;Er hat in den Ferien drei Kilo zugelegt.;He gained three kilos during the holidays.
+zurückgehen;go back, decrease, decline;Die Temperaturen werden morgen zurückgehen.;The temperatures will go down tomorrow.
+zwei;two;Ich habe zwei Katzen.;I have two cats.
+zweiter;second;Er wurde Zweiter im Rennen.;He came second in the race.
+der Äpfel;apples;Ich esse gern Äpfel.;I like eating apples.
+das Äquivalent;equivalent;Das englische Äquivalent von „Hund“ ist „dog“.;"The English equivalent of ""Hund"" is ""dog."""
+der Ärger;anger, trouble, annoyance;Er hatte großen Ärger mit seinem Chef.;He had a lot of trouble with his boss.
+die Überbelastung;overload, overstrain;Die Überbelastung der Mitarbeiter führt zu Stress.;The overload of the employees leads to stress.
+die Überzahl;superiority in numbers, numerical superiority;Die Mannschaft war in Überzahl, nachdem ein Spieler der Gegner vom Platz gestellt wurde.;The team had numerical superiority after a player from the opposing team was sent off.
+die Übung;exercise, practice, drill;Jeden Tag macht sie eine Übung für ihre Stimme.;Every day she does an exercise for her voice.
+über;over, above, about;Das Bild hängt über dem Sofa.;The picture hangs above the sofa.
+überwiegend;mainly, predominantly, mostly;Die Gäste waren überwiegend Studenten.;The guests were mainly students.
