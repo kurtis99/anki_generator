@@ -15,6 +15,7 @@ The script will:
 import argparse
 import re
 import sys
+import os
 from pathlib import Path
 
 import fitz
@@ -103,6 +104,40 @@ def save_known_words(path: Path, words: set[str]) -> None:
     """Overwrite *path* with the sorted list of words."""
     path.write_text("\n".join(sorted(words)), encoding="utf-8")
 
+def get_audio_duration(audio_path):
+    import torchaudio
+    info = torchaudio.info(audio_path)
+    return info.num_frames / info.sample_rate
+
+def mp3_to_text(audio_path, model_name="turbo", language="de"):
+    import whisper
+    import torch
+    from tqdm import tqdm
+    import torchaudio
+
+    device = "cuda" if torch.cuda.is_available() else "cpu"
+    model = whisper.load_model(model_name, device=device)
+
+    print("⏳ Transcribing... This may take a few minutes.\n")
+    result = model.transcribe(str(audio_path), language=language, verbose=True)
+
+    total_duration = get_audio_duration(audio_path)
+
+    out_txt = str()
+    for segment in tqdm(result["segments"], desc="🔁 Progress", unit="segment"):
+        start = segment["start"]
+        end = segment["end"]
+        text = segment["text"]
+
+        # Optional: Print each line with timestamps
+        # print(f"[{start:6.1f} → {end:6.1f}] {text}")
+
+        out_txt += text + "\n"
+
+    write_txt(audio_path, out_txt)
+
+    return out_txt
+
 
 # ---------- Main ------------------------------------------------------------ #
 def main() -> None:
@@ -122,13 +157,15 @@ def main() -> None:
     extracted_words: set[str] = set()
     for img_path in sorted(args.imagedir.iterdir()):
         file_suffix = img_path.suffix.lower()
-        if file_suffix not in {".png", ".jpg", ".jpeg", ".bmp", ".tiff", ".webp", ".pdf", ".txt"}:
+        if file_suffix not in {".png", ".jpg", ".jpeg", ".bmp", ".tiff", ".webp", ".pdf", ".txt", ".mp3"}:
             continue  # skip non-image files
         try:
             print(f"Processing {img_path}")
 
             if file_suffix == ".txt":
                 text = txt_to_text(img_path)
+            elif file_suffix == ".mp3":
+                text = mp3_to_text(img_path)
             elif file_suffix == ".pdf":
                 text = pdf_to_text(img_path)
             else:
@@ -138,6 +175,10 @@ def main() -> None:
 
             known_words = load_known_words(args.known)
             new_words = extracted_words - known_words
+
+            # save new words to separate file
+            new_words_file = Path(args.imagedir).joinpath("new_words.txt")
+            save_known_words(new_words_file, new_words)
 
             if new_words:
                 print("New words:")

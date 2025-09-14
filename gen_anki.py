@@ -61,10 +61,23 @@ def parse_response(text: str) -> List[List[str]]:
 def load_existing_words() -> set:
     if not os.path.exists(OUTPUT_FILE):
         return set()
+
+    articles = {"der", "die", "das"}
+
     with open(OUTPUT_FILE, encoding="utf-8") as f:
         reader = csv.reader(f, delimiter=";")
         next(reader, None)  # skip header
-        return {row[0] for row in reader if row}
+        words = set()
+        for row in reader:
+            if not row:
+                continue
+            word = row[0].strip()
+            parts = word.split(maxsplit=1)
+            if parts and parts[0].lower() in articles:
+                word = parts[1] if len(parts) > 1 else ""
+            if word:
+                words.add(word)
+        return words
 
 def load_input_words() -> List[str]:
     with open(INPUT_FILE, encoding="utf-8") as f:

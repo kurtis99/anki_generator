@@ -9,7 +9,8 @@ def download_audio(url, out='video_audio.mp3'):
     ydl_opts = {
         'format': 'bestaudio/best',
         'outtmpl': out,
-        'quiet': True
+        'quiet': True,
+        'overwrites' : True
     }
     with YoutubeDL(ydl_opts) as ydl:
         ydl.download([url])
@@ -19,7 +20,7 @@ def get_audio_duration(audio_path):
     info = torchaudio.info(audio_path)
     return info.num_frames / info.sample_rate
 
-def transcribe_with_progress(audio_path, model_name="medium", language="de"):
+def transcribe_with_progress(audio_path, model_name="turbo", language="de"):
     device = "cuda" if torch.cuda.is_available() else "cpu"
     model = whisper.load_model(model_name, device=device)
 
@@ -28,7 +29,7 @@ def transcribe_with_progress(audio_path, model_name="medium", language="de"):
 
     total_duration = get_audio_duration(audio_path)
 
-    with open("transcript.txt", "w", encoding="utf-8") as f:
+    with open("transcript.txt", "w+", encoding="utf-8") as f:
         for segment in tqdm(result["segments"], desc="🔁 Progress", unit="segment"):
             start = segment["start"]
             end = segment["end"]

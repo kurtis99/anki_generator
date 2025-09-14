@@ -45,7 +45,7 @@ def _suffix_try(word: str, suffixes: list[str]) -> str | None:
 
 def _verb_lemma_fallback(token_text: str, spacy_lemma: str) -> str | None:
     if _GERMALEMMA is not None:
-        cand = _GERMALEMMA.find_lemma(token_text, upos="VERB")
+        cand = _GERMALEMMA.find_lemma(token_text, "VERB")
         if cand and _in_dict(cand):
             return cand
 
@@ -71,8 +71,8 @@ def _verb_lemma_fallback(token_text: str, spacy_lemma: str) -> str | None:
 def normalize_and_lemmatize_tokens(
     text: str,
     nlp: spacy.Language,
-    *,
     debug_en: bool = False,
+    *,
     exclude_person_names: bool = True,
     exclude_proper_nouns: bool = True,
     capitalize_nouns: bool = True,
@@ -94,7 +94,7 @@ def normalize_and_lemmatize_tokens(
         if exclude_proper_nouns and token.pos_ == "PROPN":
             continue
 
-        if len(token.lemma_) <= 2 and not token.is_alpha:
+        if len(token.lemma_) <= 2:
             continue
 
         word_lower = token.text.lower()
