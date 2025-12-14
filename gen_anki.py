@@ -1,14 +1,15 @@
-import os
 import csv
+import os
 import sys
-import spacy
 from typing import List
+
+import spacy
 from openai import OpenAI
 
 INPUT_FILE = "known_words.txt"
 OUTPUT_FILE = "anki_cards.csv"
-#INPUT_FILE = "test.txt"
-#OUTPUT_FILE = "anki_test.csv"
+# INPUT_FILE = "test.txt"
+# OUTPUT_FILE = "anki_test.csv"
 BATCH_SIZE = 10
 
 api_key = os.getenv("API_KEY")
@@ -18,11 +19,8 @@ if not api_key:
 
 client = OpenAI(api_key=api_key)
 
-SUPPORTED_MODELS = [
-    "gpt-4.1",
-    "gpt-4o",
-    "gpt-3.5-turbo"
-]
+SUPPORTED_MODELS = ["gpt-4.1", "gpt-4o", "gpt-3.5-turbo"]
+
 
 def select_model():
     print("Available models:")
@@ -34,6 +32,7 @@ def select_model():
     except Exception:
         print("❌ Invalid selection.")
         sys.exit(1)
+
 
 def build_prompt(words: List[str]) -> str:
     prompt = (
@@ -47,6 +46,7 @@ def build_prompt(words: List[str]) -> str:
     prompt += "\n".join(words)
     return prompt
 
+
 def parse_response(text: str) -> List[List[str]]:
     lines = [line.strip() for line in text.strip().split("\n") if line.strip()]
     rows = []
@@ -57,6 +57,7 @@ def parse_response(text: str) -> List[List[str]]:
         else:
             print(f"⚠️ Skipping malformed line: {line}")
     return rows
+
 
 def load_existing_words() -> set:
     if not os.path.exists(OUTPUT_FILE):
@@ -79,9 +80,11 @@ def load_existing_words() -> set:
                 words.add(word)
         return words
 
+
 def load_input_words() -> List[str]:
     with open(INPUT_FILE, encoding="utf-8") as f:
         return [line.strip() for line in f if line.strip()]
+
 
 def add_article_if_noun(word: str, nlp: spacy.Language) -> str:
     doc = nlp(word)
@@ -95,6 +98,42 @@ def add_article_if_noun(word: str, nlp: spacy.Language) -> str:
             elif "Neut" in gender:
                 return f"das {word}"
     return word  # return unchanged if not a noun
+
+
+def update_csv(all_new_rows, OUTPUT_FILE, nlp):
+    data = []
+
+    # 1. Read existing data (if file exists)
+    if os.path.exists(OUTPUT_FILE):
+        with open(OUTPUT_FILE, newline="", encoding="utf-8") as csvfile:
+            reader = csv.reader(csvfile, delimiter=";")
+            header = next(reader, None)  # skip header
+            if header:
+                data.extend(reader)
+
+    # 2. Add new rows (with article if noun)
+    for row in all_new_rows:
+        word_with_article = add_article_if_noun(row[0], nlp)
+        data.append([word_with_article] + row[1:])
+
+    # 3. Deduplicate by German Word (first column)
+    seen = set()
+    unique_data = []
+    for row in data:
+        word = row[0].strip().lower()
+        if word not in seen:
+            seen.add(word)
+            unique_data.append(row)
+
+    # 4. Sort rows by the first column (German Word)
+    unique_data.sort(key=lambda r: r[0].lower())
+
+    # 5. Write everything back to file
+    with open(OUTPUT_FILE, "w", newline="", encoding="utf-8") as csvfile:
+        writer = csv.writer(csvfile, delimiter=";")
+        writer.writerow(["German Word", "English", "German Example", "English Example"])
+        writer.writerows(unique_data)
+
 
 def main():
     model = select_model()
@@ -110,7 +149,7 @@ def main():
     all_new_rows = []
 
     for i in range(0, len(new_words), BATCH_SIZE):
-        batch = new_words[i:i+BATCH_SIZE]
+        batch = new_words[i : i + BATCH_SIZE]
         print(f"🔄 Processing batch: {batch}")
         prompt = build_prompt(batch)
 
@@ -130,18 +169,10 @@ def main():
 
     nlp = spacy.load("de_core_news_lg")
 
-    # Append new rows to the output CSV
-    file_exists = os.path.exists(OUTPUT_FILE)
-    with open(OUTPUT_FILE, "a", newline="", encoding="utf-8") as csvfile:
-        writer = csv.writer(csvfile, delimiter=";")
-        if not file_exists:
-            writer.writerow(["German Word", "English", "German Example", "English Example"])
-        for row in all_new_rows:
-            word_with_article = add_article_if_noun(row[0], nlp)
-            writer.writerow([word_with_article] + row[1:])
+    update_csv(all_new_rows, OUTPUT_FILE, nlp)
 
     print(f"\n✅ Added {len(all_new_rows)} new word(s) to {OUTPUT_FILE}")
 
+
 if __name__ == "__main__":
     main()
-
